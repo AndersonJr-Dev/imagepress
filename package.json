@@ -1,0 +1,25 @@
+{
+  "name": "imagepress",
+  "version": "1.0.0",
+  "description": "Aplicativo Electron para otimização de imagens",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "electron",
+    "image",
+    "compression",
+    "optimization"
+  ],
+  "author": "ImagePress",
+  "license": "MIT",
+  "dependencies": {
+    "electron": "^28.0.0",
+    "sharp": "^0.33.0"
+  },
+  "devDependencies": {
+    "electron": "^28.0.0"
+  }
+}

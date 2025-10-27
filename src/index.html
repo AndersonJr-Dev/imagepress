@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ImagePress - Otimizador de Imagens</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🖼️ ImagePress</h1>
+            <p>Otimize suas imagens facilmente</p>
+        </header>
+
+        <main>
+            <div id="drop-zone" class="drop-zone">
+                <div class="drop-content">
+                    <div class="drop-icon">📁</div>
+                    <h2>Arraste suas imagens (JPG/PNG) aqui</h2>
+                    <p>ou clique para selecionar arquivos</p>
+                    <div class="supported-formats">
+                        <span class="format">JPG</span>
+                        <span class="format">JPEG</span>
+                        <span class="format">PNG</span>
+                    </div>
+                </div>
+            </div>
+
+            <div id="status-message" class="status-message"></div>
+
+            <div id="results" class="results-container"></div>
+        </main>
+
+        <footer>
+            <p>Desenvolvido com Electron + Sharp</p>
+        </footer>
+    </div>
+
+    <script src="renderer.js"></script>
+</body>
+</html>

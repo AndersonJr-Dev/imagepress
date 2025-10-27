@@ -1,0 +1,35 @@
+# Dependências
+node_modules/
+
+# Builds e pacotes
+out/
+dist/
+build/
+release/
+
+# Cache e artefatos
+.cache/
+coverage/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE/Editor
+.vscode/
+.idea/
+
+# SO
+.DS_Store
+Thumbs.db
+
+# Ambiente
+.env
+.env.local
+
+# Electron
+*.asar
+**/*.asar
+
+# Misc
+logs/
